@@ -1,7 +1,5 @@
 # breast-cancer-diagnosis-prediction
 
-# Breast Cancer Diagnosis Prediction with Feature Selection
-
 ## 1. Project Overview
 
 Breast cancer is one of the most common types of cancer worldwide. Early and accurate identification of breast tumors is important for supporting effective medical decision-making.

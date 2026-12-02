@@ -240,7 +240,8 @@ This project is developed collaboratively by a team of two members.
 | Team Member | Responsibilities |
 |---|---|
 | Person 1 | Dataset collection, data preprocessing, exploratory data analysis, and visualization |
-| Person 2 | Feature selection, machine learning model development, model evaluation, and comparison |
+| Person 2 | Feature selection, machine learning model development |
+| Person 3 | Model evaluation and comparison |
 
 Both members will collaborate on the final documentation, results interpretation, and project presentation.
 
